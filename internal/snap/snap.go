@@ -23,7 +23,7 @@ func (s *Store) Restore(data map[string]string, version int) {
 	for k, v := range data {
 		s.data[k] = v
 	}
-	// BUG: forget version
+	s.version = version
 }
 
 func (s *Store) Version() int { return s.version }
